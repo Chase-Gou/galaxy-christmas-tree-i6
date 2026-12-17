@@ -95,9 +95,8 @@ export class Experience {
     this.playFireworksWithoutPhotos = options.playFireworksWithoutPhotos || (complete => complete());
     this.onFireworkSound = options.onFireworkSound || (() => {});
 
-    this.mobile =
-      window.matchMedia('(pointer: coarse)').matches ||
-      Math.min(window.innerWidth, window.innerHeight) < 650;
+    // 所有设备统一按电脑处理：使用电脑档的粒子数与渲染分辨率上限
+    this.mobile = false;
 
     this.quality = 'medium';
     this.themeId = 'classicEmerald';
