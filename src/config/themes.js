@@ -145,4 +145,13 @@ export const QUALITY_PRESETS = {
     maxDim: 1920,
     sizeBoost: 1.04,
   },
+  ultra: {
+    id: 'ultra',
+    label: '超清',
+    scaleDesktop: 1.0,
+    scaleMobile: 0.45,
+    maxDpr: 3,
+    maxDim: 6144,
+    sizeBoost: 1.0,
+  },
 };

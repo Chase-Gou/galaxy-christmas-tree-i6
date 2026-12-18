@@ -1,7 +1,8 @@
 # Galaxy Christmas Tree · 星河粒子圣诞树
 
 > **修改说明**：本仓库基于 [zwxll/galaxy-christmas-tree](https://github.com/zwxll/galaxy-christmas-tree) 修改，原作者 GitHub 为 `zwxll`，抖音号 `Vvxxx1223`，感谢原作者的开源分享。
-> 唯一的功能改动是关闭手机判定，让所有设备统一按电脑档渲染（粒子数和渲染分辨率上限都取电脑档的值）。
+> 功能改动有两处：一是关闭手机判定，让所有设备统一按电脑档渲染（粒子数和渲染分辨率上限都取电脑档的值）；
+> 二是在画质下拉里新增「超清」档（粒子 29 万、像素比上限 3、最长边 6144），供 6K 大屏（如车机全景屏）按屏幕原生分辨率渲染，原有三档不变。
 > 本修改版在线地址：https://chase-gou.github.io/galaxy-christmas-tree-desktop/
 
 基于 **Three.js (WebGL2 GLSL ES 3.00)** 与 **MediaPipe Hands** 构建的互动 3D 星河粒子圣诞树，融合螺旋生长开场动画、多主题切换、可编辑冬日祝福与粒子文字烟花、内置圣诞音乐与真实烟花音效、3D 圆形流金照片画廊、二维码分享与摄像头手势交互。
