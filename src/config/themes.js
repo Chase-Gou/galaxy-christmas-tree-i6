@@ -147,7 +147,7 @@ export const QUALITY_PRESETS = {
   },
   balanced: {
     id: 'balanced',
-    label: '均衡 2K',
+    label: '标清 2K',
     scaleDesktop: 0.7,
     scaleMobile: 0.4,
     maxDpr: 3,
