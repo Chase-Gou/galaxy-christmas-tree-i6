@@ -817,7 +817,9 @@ export class Experience {
     const cssH = Math.max(1, this.canvas.clientHeight || window.innerHeight);
 
     const preset = QUALITY_PRESETS[this.quality] || QUALITY_PRESETS.medium;
-    let dpr = Math.min(window.devicePixelRatio || 1, this.mobile ? Math.min(1.2, preset.maxDpr) : preset.maxDpr);
+    // renderScale：按设备原生像素比的比例渲染（0.8 表示渲染分辨率的长边为原生的 80%）
+    const nativeDpr = (window.devicePixelRatio || 1) * (preset.renderScale || 1);
+    let dpr = Math.min(nativeDpr, this.mobile ? Math.min(1.2, preset.maxDpr) : preset.maxDpr);
     let maxDim = this.mobile ? 960 : preset.maxDim;
     if (this.gesturePerformanceMode) {
       dpr = Math.min(dpr, this.mobile ? 0.95 : 1.15);

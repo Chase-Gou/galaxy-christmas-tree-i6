@@ -145,6 +145,16 @@ export const QUALITY_PRESETS = {
     maxDim: 1920,
     sizeBoost: 1.04,
   },
+  balanced: {
+    id: 'balanced',
+    label: '均衡',
+    scaleDesktop: 0.7,
+    scaleMobile: 0.4,
+    renderScale: 0.8,
+    maxDpr: 3,
+    maxDim: 6144,
+    sizeBoost: 1.03,
+  },
   hd: {
     id: 'hd',
     label: '高清',
