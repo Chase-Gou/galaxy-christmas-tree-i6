@@ -1082,7 +1082,8 @@ export class TreeParticles {
     }
 
     this.particleCount = positions.length / 3 + 1;
-    this.uniforms.u_densityNormalizer.value = clamp(Math.pow(0.75 / qualityScale, 0.55), 0.75, 2.15);
+    // 粒子系数超过 1 后（超清 6K 档）继续按公式调暗单颗粒子，避免高密度处过亮发白
+    this.uniforms.u_densityNormalizer.value = clamp(Math.pow(0.75 / qualityScale, 0.55), 0.5, 2.15);
     this.uniforms.u_sizeBoost.value = sizeBoost;
 
     this.geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));

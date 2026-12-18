@@ -166,7 +166,7 @@ export const QUALITY_PRESETS = {
   ultra: {
     id: 'ultra',
     label: '超清 6K',
-    scaleDesktop: 1.0,
+    scaleDesktop: 2.0,
     scaleMobile: 0.45,
     maxDpr: 3,
     maxDim: 6144,
