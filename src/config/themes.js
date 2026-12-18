@@ -145,6 +145,15 @@ export const QUALITY_PRESETS = {
     maxDim: 1920,
     sizeBoost: 1.04,
   },
+  hd: {
+    id: 'hd',
+    label: '高清',
+    scaleDesktop: 0.8,
+    scaleMobile: 0.4,
+    maxDpr: 2,
+    maxDim: 3840,
+    sizeBoost: 1.02,
+  },
   ultra: {
     id: 'ultra',
     label: '超清',
